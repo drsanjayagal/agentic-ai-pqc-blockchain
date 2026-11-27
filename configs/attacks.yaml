@@ -1,0 +1,67 @@
+attacks:
+  scenarios:
+    - name: "malicious_agent"
+      description: "Autonomous malicious agent initiates fraudulent transactions."
+      intensity_levels: [0.1, 0.3, 0.5, 0.7, 0.9]
+      targets: ["transaction", "communication"]
+      severity: "high"
+    - name: "compromised_identity"
+      description: "Legitimate agent identity compromised; adversary signs transactions."
+      intensity_levels: [0.1, 0.3, 0.5]
+      targets: ["authentication", "transaction"]
+      severity: "high"
+    - name: "byzantine_behaviour"
+      description: "Byzantine node sends conflicting consensus messages."
+      intensity_levels: [0.1, 0.2, 0.33]
+      targets: ["consensus"]
+      severity: "critical"
+    - name: "sybil_like"
+      description: "Adversary spawns many pseudo-identities."
+      intensity_levels: [0.05, 0.15, 0.3]
+      targets: ["identity", "consensus"]
+      severity: "high"
+    - name: "replay_attack"
+      description: "Adversary replays previously valid signed transactions."
+      intensity_levels: [0.05, 0.10, 0.20]
+      targets: ["transaction"]
+      severity: "medium"
+    - name: "transaction_manipulation"
+      description: "Modification of transaction payload en route."
+      intensity_levels: [0.05, 0.10, 0.20]
+      targets: ["transaction", "network"]
+      severity: "high"
+    - name: "unauthorized_transaction"
+      description: "Transactions without valid authentication."
+      intensity_levels: [0.05, 0.10, 0.20]
+      targets: ["transaction", "authentication"]
+      severity: "medium"
+    - name: "signature_failure"
+      description: "Forced signature verification failures."
+      intensity_levels: [0.02, 0.05, 0.10]
+      targets: ["authentication"]
+      severity: "low"
+    - name: "communication_interception"
+      description: "MITM intercepts agent-to-agent communication."
+      intensity_levels: [0.05, 0.10, 0.20]
+      targets: ["communication"]
+      severity: "high"
+    - name: "dos_congestion"
+      description: "Network congestion mimicking DoS conditions."
+      intensity_levels: [0.3, 0.6, 0.9]
+      targets: ["network"]
+      severity: "high"
+    - name: "collusion"
+      description: "Group of colluding agents coordinate fraudulent behaviour."
+      intensity_levels: [0.05, 0.10, 0.20]
+      targets: ["transaction", "consensus", "trust"]
+      severity: "high"
+    - name: "adversarial_manipulation"
+      description: "Adversarial perturbation of behavioural features."
+      intensity_levels: [0.05, 0.10, 0.20]
+      targets: ["ml_features"]
+      severity: "medium"
+    - name: "quantum_threat"
+      description: "Simulated quantum-capability threat to classical keys."
+      intensity_levels: [0.0, 1.0]  # binary: absent/present threat scenario
+      targets: ["classical_cryptography"]
+      severity: "critical"

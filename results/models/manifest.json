@@ -1,0 +1,34 @@
+{
+  "decision_tree": {
+    "kind": "classifier",
+    "path": "E:\\Publishing Projects\\repository\\agentic-ai-pqc-blockchain\\results\\models\\decision_tree.joblib"
+  },
+  "random_forest": {
+    "kind": "classifier",
+    "path": "E:\\Publishing Projects\\repository\\agentic-ai-pqc-blockchain\\results\\models\\random_forest.joblib"
+  },
+  "logistic_regression": {
+    "kind": "classifier",
+    "path": "E:\\Publishing Projects\\repository\\agentic-ai-pqc-blockchain\\results\\models\\logistic_regression.joblib"
+  },
+  "svm": {
+    "kind": "classifier",
+    "path": "E:\\Publishing Projects\\repository\\agentic-ai-pqc-blockchain\\results\\models\\svm.joblib"
+  },
+  "gradient_boosting": {
+    "kind": "classifier",
+    "path": "E:\\Publishing Projects\\repository\\agentic-ai-pqc-blockchain\\results\\models\\gradient_boosting.joblib"
+  },
+  "isolation_forest": {
+    "kind": "anomaly",
+    "path": "E:\\Publishing Projects\\repository\\agentic-ai-pqc-blockchain\\results\\models\\isolation_forest.joblib"
+  },
+  "lof": {
+    "kind": "anomaly",
+    "path": "E:\\Publishing Projects\\repository\\agentic-ai-pqc-blockchain\\results\\models\\lof.joblib"
+  },
+  "one_class_svm": {
+    "kind": "anomaly",
+    "path": "E:\\Publishing Projects\\repository\\agentic-ai-pqc-blockchain\\results\\models\\one_class_svm.joblib"
+  }
+}

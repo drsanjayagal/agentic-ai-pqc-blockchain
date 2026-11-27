@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite it as below."
+type: software
+title: "A Machine Learning-Driven Post-Quantum Secure Framework for Trustworthy Agentic AI in Decentralized Blockchain Ecosystems"
+authors:
+  - family-names: "Agal"
+    given-names: "Sanjay"
+    affiliation: "Department of Artificial Intelligence and Data Science, Parul Institute of Engineering and Technology, Faculty of Engineering & Technology, Parul University, Vadodara, Gujarat, India"
+    orcid: "https://orcid.org/0000-0000-0000-0000"  # PLACEHOLDER: replace with actual ORCID
+repository-code: "https://github.com/drsanjayagal/agentic-ai-pqc-blockchain"
+url: "https://github.com/drsanjayagal/agentic-ai-pqc-blockchain"
+license: MIT
+version: "0.1.0"
+date-released: "2025-01-01"
+keywords:
+  - agentic AI
+  - post-quantum cryptography
+  - blockchain
+  - trustworthy AI
+  - machine learning
+  - threat detection
+  - ML-KEM
+  - ML-DSA
+  - SLH-DSA

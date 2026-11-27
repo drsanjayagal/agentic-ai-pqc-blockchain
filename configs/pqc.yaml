@@ -1,0 +1,52 @@
+pqc:
+  mode: "auto"   # auto | real | simulated
+  algorithms:
+    pqc:
+      - "ML-KEM-768"
+      - "ML-DSA-65"
+      - "SLH-DSA-SHA2-128s"
+    classical:
+      - "RSA-2048"
+      - "ECDSA-P256"
+  benchmark:
+    n_iterations_smoke: 5
+    n_iterations_full: 100
+    warmup_iterations: 1
+  # Simulated performance coefficients (used ONLY when backend unavailable).
+  # These are ANALYTICAL ESTIMATES, not measured benchmarks.
+  simulated_estimates:
+    ML-KEM-768:
+      keygen_ms: 0.10
+      encaps_ms: 0.12
+      decaps_ms: 0.14
+      public_key_bytes: 1184
+      private_key_bytes: 2400
+      ciphertext_bytes: 1088
+    ML-DSA-65:
+      keygen_ms: 0.30
+      sign_ms: 0.60
+      verify_ms: 0.40
+      public_key_bytes: 1952
+      private_key_bytes: 4032
+      signature_bytes: 3309
+    SLH-DSA-SHA2-128s:
+      keygen_ms: 2.00
+      sign_ms: 20.0
+      verify_ms: 3.00
+      public_key_bytes: 32
+      private_key_bytes: 64
+      signature_bytes: 7856
+    RSA-2048:
+      keygen_ms: 25.0
+      sign_ms: 4.0
+      verify_ms: 0.2
+      public_key_bytes: 294
+      private_key_bytes: 1190
+      signature_bytes: 256
+    ECDSA-P256:
+      keygen_ms: 0.5
+      sign_ms: 0.8
+      verify_ms: 1.2
+      public_key_bytes: 64
+      private_key_bytes: 32
+      signature_bytes: 64

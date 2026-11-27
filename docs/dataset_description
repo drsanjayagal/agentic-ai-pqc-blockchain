@@ -1,0 +1,20 @@
+# Dataset Description
+
+The repository generates eight synthetic/simulated datasets:
+
+| Dataset | Minimum target (full mode) |
+|---|---:|
+| agent_behaviour | 100,000 |
+| agent_trust | 100,000 |
+| blockchain_transactions | 100,000 |
+| cryptographic_benchmarks | 50,000 |
+| security_events | 50,000 |
+| network_performance | configurable |
+| integrated_experiments | configurable |
+| agent_profiles | 20,000 |
+
+**Important**: All data is *synthetic* or *simulated*. Cryptographic benchmark
+rows include `is_simulated` and `measurement_note` columns — values in rows
+where `is_simulated=True` are analytical estimates, not measured benchmarks.
+The full-mode cryptographic benchmark row count is subject to real benchmark
+feasibility (liboqs / PyCA `cryptography` available).

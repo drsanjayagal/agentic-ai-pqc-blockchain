@@ -1,0 +1,12 @@
+data/raw/.gitkeep
+data/processed/.gitkeep
+data/metadata/.gitkeep
+results/experiments/.gitkeep
+results/metrics/.gitkeep
+results/models/.gitkeep
+results/logs/.gitkeep
+visualizations/distributions/.gitkeep
+visualizations/performance/.gitkeep
+visualizations/security/.gitkeep
+visualizations/explainability/.gitkeep
+visualizations/scalability/.gitkeep

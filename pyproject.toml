@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-pqc-blockchain"
+version = "0.1.0"
+description = "ML-driven post-quantum secure framework for trustworthy agentic AI in decentralized blockchain ecosystems"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "Sanjay Agal", email = "sanjay.agal@example.com" }
+]
+keywords = ["agentic-ai", "post-quantum-cryptography", "blockchain", "trustworthy-ai", "threat-detection"]
+dependencies = [
+  "numpy>=1.26.0",
+  "pandas>=2.1.0",
+  "pyarrow>=14.0.0",
+  "scikit-learn>=1.4.0",
+  "scipy>=1.11.0",
+  "matplotlib>=3.8.0",
+  "PyYAML>=6.0.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4.0", "joblib>=1.3.0"]
+pqc = ["liboqs-python>=0.10.0"]
+explain = ["shap>=0.44.0"]
+xgboost = ["xgboost>=2.0.0"]
+deep = ["torch>=2.1.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

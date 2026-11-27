@@ -1,0 +1,23 @@
+# Global defaults merged into every run.
+project:
+  name: "agentic-ai-pqc-blockchain"
+  version: "0.1.0"
+  repository_url: "https://github.com/drsanjayagal/agentic-ai-pqc-blockchain"
+
+random:
+  master_seed: 20250101
+  n_seeds: 5
+
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  data_metadata: "data/metadata"
+  results_experiments: "results/experiments"
+  results_metrics: "results/metrics"
+  results_models: "results/models"
+  results_logs: "results/logs"
+  visualizations: "visualizations"
+
+run:
+  mode: "smoke"     # smoke | full
+  verbose: true

@@ -1,0 +1,18 @@
+experiments:
+  seeds: [20250101, 20250102, 20250103, 20250104, 20250105]
+  crypto:
+    algorithms: ["ML-KEM-768", "ML-DSA-65", "SLH-DSA-SHA2-128s", "RSA-2048", "ECDSA-P256"]
+  blockchain:
+    n_nodes_list: [10, 20, 50]
+    pqc_enabled: [false, true]
+  trust:
+    scenarios: ["normal", "adversarial"]
+  detection:
+    models: ["decision_tree", "random_forest", "logistic_regression", "svm", "gradient_boosting", "isolation_forest", "lof", "one_class_svm"]
+  ablation:
+    components: ["pqc", "ml_detection", "trust_management", "explainability", "behavioural_monitoring"]
+  robustness:
+    unseen_seeds: [9991, 9992, 9993]
+    unseen_attack_intensities: [0.15, 0.45, 0.75]
+    unseen_agent_populations: [500, 2000]
+    unseen_network_conditions: ["low_congestion", "high_congestion"]

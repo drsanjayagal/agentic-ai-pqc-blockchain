@@ -1,0 +1,16 @@
+blockchain:
+  n_nodes: 20
+  block_capacity: 200
+  consensus:
+    type: "pbft_like"
+    byzantine_fraction_threshold: 0.33
+    latency_base_ms: 20.0
+    latency_jitter_ms: 5.0
+  network:
+    propagation_delay_ms_mean: 30.0
+    propagation_delay_ms_std: 8.0
+    congestion_level: 0.2
+  transaction:
+    invalid_rate: 0.03
+    replay_rate: 0.02
+    signature_failure_rate: 0.02

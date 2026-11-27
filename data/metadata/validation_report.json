@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-11-27T14:54:43.764952+00:00",
+  "files": {
+    "agent_profiles": {
+      "exists": true,
+      "rows": 20000,
+      "issues": []
+    },
+    "agent_behaviour": {
+      "exists": true,
+      "rows": 100000,
+      "issues": []
+    },
+    "agent_trust": {
+      "exists": true,
+      "rows": 20000,
+      "issues": []
+    },
+    "blockchain_transactions": {
+      "exists": true,
+      "rows": 100000,
+      "issues": []
+    },
+    "cryptographic_benchmarks": {
+      "exists": true,
+      "rows": 50000,
+      "issues": []
+    },
+    "security_events": {
+      "exists": true,
+      "rows": 50000,
+      "issues": []
+    },
+    "network_performance": {
+      "exists": true,
+      "rows": 25,
+      "issues": []
+    },
+    "integrated_experiments": {
+      "exists": true,
+      "rows": 20000,
+      "issues": []
+    }
+  }
+}

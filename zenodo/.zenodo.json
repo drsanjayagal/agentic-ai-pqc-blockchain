@@ -1,0 +1,36 @@
+{
+  "title": "Synthetic Dataset: A Machine Learning-Driven Post-Quantum Secure Framework for Trustworthy Agentic AI in Decentralized Blockchain Ecosystems",
+  "description": "Synthetic and simulated datasets supporting reproducibility of the research framework. Includes agent behaviour, agent trust, blockchain transactions, cryptographic benchmarks, security events, network performance, and integrated experiment observations. All data is synthetic/simulated. Cryptographic benchmark rows are labelled as simulated where real backends were unavailable.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "0.1.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Agal, Sanjay",
+      "affiliation": "Department of Artificial Intelligence and Data Science, Parul Institute of Engineering and Technology, Faculty of Engineering & Technology, Parul University, Vadodara, Gujarat, India",
+      "orcid": "0000-0000-0000-0000"
+    }
+  ],
+  "keywords": [
+    "agentic AI",
+    "post-quantum cryptography",
+    "blockchain",
+    "trustworthy AI",
+    "machine learning",
+    "threat detection",
+    "ML-KEM",
+    "ML-DSA",
+    "SLH-DSA",
+    "synthetic dataset"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/drsanjayagal/agentic-ai-pqc-blockchain",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "ORCID, DOI, and publication metadata are placeholders to be supplied by the researcher. This JSON is prepared for manual upload — no upload is performed automatically."
+}

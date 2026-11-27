@@ -1,0 +1,30 @@
+dataset:
+  output_format: ["csv", "parquet"]
+  sizes:
+    smoke:
+      agents: 200
+      agent_behaviour: 2000
+      agent_trust: 2000
+      agent_profiles: 500
+      blockchain_transactions: 2000
+      cryptographic_benchmarks: 300
+      security_events: 1000
+      network_performance: 300
+      integrated_experiments: 500
+    full:
+      agents: 2000
+      agent_behaviour: 100000
+      agent_trust: 100000
+      agent_profiles: 20000
+      blockchain_transactions: 100000
+      cryptographic_benchmarks: 50000
+      security_events: 50000
+      network_performance: 5000
+      integrated_experiments: 20000
+  class_imbalance:
+    malicious_rate: 0.15
+    compromised_rate: 0.08
+    byzantine_rate: 0.05
+  timestamps:
+    start: "2025-01-01T00:00:00"
+    interval_seconds: 1.0

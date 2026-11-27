@@ -1,0 +1,19 @@
+{
+  "timestamp_utc": "2026-11-27T14:53:37.044355+00:00",
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 158 Stepping 11, GenuineIntel",
+  "library_versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "liboqs-python": "not_installed",
+    "cryptography": "not_installed",
+    "shap": "not_installed",
+    "xgboost": "not_installed",
+    "torch": "not_installed"
+  }
+}

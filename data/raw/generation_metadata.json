@@ -1,0 +1,27 @@
+{
+  "generated_at_utc": "2026-11-27T14:54:41.816968Z",
+  "mode": "full",
+  "master_seed": 20250101,
+  "sizes": {
+    "agents": 2000,
+    "agent_behaviour": 100000,
+    "agent_trust": 100000,
+    "agent_profiles": 20000,
+    "blockchain_transactions": 100000,
+    "cryptographic_benchmarks": 50000,
+    "security_events": 50000,
+    "network_performance": 5000,
+    "integrated_experiments": 20000
+  },
+  "frame_rows": {
+    "agent_profiles": 20000,
+    "agent_behaviour": 100000,
+    "agent_trust": 20000,
+    "blockchain_transactions": 100000,
+    "cryptographic_benchmarks": 50000,
+    "security_events": 50000,
+    "network_performance": 25,
+    "integrated_experiments": 20000
+  },
+  "note": "All datasets are SYNTHETIC/SIMULATED. Cryptographic benchmarks may be simulated (see 'is_simulated' and 'measurement_note' columns)."
+}
