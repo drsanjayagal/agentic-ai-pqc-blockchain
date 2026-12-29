@@ -56,3 +56,7 @@ zenodo_release/
 # Sample outputs (regenerated)
 results/metrics/smoke_*
 results/experiments/smoke_*
+# Track Zenodo release artefacts explicitly
+!zenodo_release_v2.zip
+!zenodo_release_v2.zip.sha256
+!zenodo_release_v*.zip
