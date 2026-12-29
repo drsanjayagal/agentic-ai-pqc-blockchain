@@ -1,0 +1,10 @@
+﻿BRANCH=B | scenario_id n_unique=1 (S0) | no split column exported | 12/29/2026 06:20:16
+ML SPLIT ANALYSIS
+-----------------
+File: src/agentic_pqc/ml/preprocessing.py
+Source dataset: agent_profiles.csv (20,000 rows, 20,000 unique agents)
+train_test_split called at lines 98 and 104
+Groups variable: <what the code uses>
+Stratify: <what the code uses>
+Conclusion: row-wise split of a one-row-per-agent table => agent-disjoint by construction
+Evidence: split_validation_report.txt shows 20,000 rows / 20,000 unique agent_id

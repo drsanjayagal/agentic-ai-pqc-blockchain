@@ -1,0 +1,492 @@
+{
+  "trust_by_category": {
+    "honest": {
+      "n": 12055,
+      "trust_prior_mean": 0.7690646774782248,
+      "trust_new_mean": 0.7958559787639984,
+      "delta_mean": 0.026791301285773537,
+      "consistency_mean": 0.7663355736209042
+    },
+    "selfish": {
+      "n": 1925,
+      "trust_prior_mean": 0.5403379106493507,
+      "trust_new_mean": 0.5935208451948052,
+      "delta_mean": 0.05318293454545454,
+      "consistency_mean": 0.5340739953246754
+    },
+    "resource_constrained": {
+      "n": 1613,
+      "trust_prior_mean": 0.6227338375697458,
+      "trust_new_mean": 0.669447341599504,
+      "delta_mean": 0.04671350402975822,
+      "consistency_mean": 0.6262346131432114
+    },
+    "untrusted_external": {
+      "n": 1427,
+      "trust_prior_mean": 0.3999193440784863,
+      "trust_new_mean": 0.4714876454099509,
+      "delta_mean": 0.0715683013314646,
+      "consistency_mean": 0.40349705886475123
+    },
+    "compromised": {
+      "n": 1186,
+      "trust_prior_mean": 0.3899309392917369,
+      "trust_new_mean": 0.4547985193929173,
+      "delta_mean": 0.06486758010118045,
+      "consistency_mean": 0.39812637858347383
+    },
+    "malicious": {
+      "n": 1052,
+      "trust_prior_mean": 0.26399848574144485,
+      "trust_new_mean": 0.33718695627376427,
+      "delta_mean": 0.07318847053231939,
+      "consistency_mean": 0.2695716017110266
+    },
+    "byzantine": {
+      "n": 364,
+      "trust_prior_mean": 0.3585755824175824,
+      "trust_new_mean": 0.4287706785714286,
+      "delta_mean": 0.07019509615384616,
+      "consistency_mean": 0.35657663186813177
+    },
+    "colluding": {
+      "n": 378,
+      "trust_prior_mean": 0.29781167460317465,
+      "trust_new_mean": 0.3662563915343915,
+      "delta_mean": 0.06844471693121694,
+      "consistency_mean": 0.2841589047619048
+    }
+  },
+  "attack_family_counts": {
+    "collusion": {
+      "count": 4004,
+      "severity": "high"
+    },
+    "byzantine_behaviour": {
+      "count": 3913,
+      "severity": "critical"
+    },
+    "dos_congestion": {
+      "count": 3881,
+      "severity": "high"
+    },
+    "compromised_identity": {
+      "count": 3867,
+      "severity": "high"
+    },
+    "adversarial_manipulation": {
+      "count": 3864,
+      "severity": "medium"
+    },
+    "unauthorized_transaction": {
+      "count": 3849,
+      "severity": "medium"
+    },
+    "malicious_agent": {
+      "count": 3841,
+      "severity": "high"
+    },
+    "communication_interception": {
+      "count": 3831,
+      "severity": "high"
+    },
+    "replay_attack": {
+      "count": 3800,
+      "severity": "medium"
+    },
+    "quantum_threat": {
+      "count": 3799,
+      "severity": "critical"
+    },
+    "transaction_manipulation": {
+      "count": 3788,
+      "severity": "high"
+    },
+    "signature_failure": {
+      "count": 3783,
+      "severity": "low"
+    },
+    "sybil_like": {
+      "count": 3780,
+      "severity": "high"
+    }
+  },
+  "byzantine_sweep": {
+    "fractions": [
+      0.0,
+      0.02,
+      0.04,
+      0.06,
+      0.08,
+      0.1,
+      0.12,
+      0.14,
+      0.16,
+      0.18,
+      0.2,
+      0.22,
+      0.24,
+      0.26,
+      0.28,
+      0.3,
+      0.32,
+      0.34,
+      0.36,
+      0.38,
+      0.4,
+      0.42,
+      0.44,
+      0.46,
+      0.48,
+      0.5
+    ],
+    "consensus_success": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "consensus_latency_ms": [
+      20.17694241932216,
+      21.034525689086507,
+      21.75220145470241,
+      22.50389031665448,
+      23.24835207174941,
+      23.959630563231148,
+      24.60104464483224,
+      25.676422876339174,
+      26.420135015294974,
+      27.145116496235044,
+      28.085488299142156,
+      28.984163371587407,
+      29.430227628507357,
+      30.474559087054953,
+      31.20282750632547,
+      31.84059960504143,
+      32.41640468982273,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN,
+      NaN
+    ]
+  },
+  "pareto_summary": {
+    "('tps', 'mean')": {
+      "('conventional', 0)": 500.7526257789,
+      "('conventional', 1)": 499.0042159221,
+      "('pqc', 0)": 350.8731127296,
+      "('pqc', 1)": 350.0001909555
+    },
+    "('tps', 'std')": {
+      "('conventional', 0)": 80.2107626947,
+      "('conventional', 1)": 80.5735166725,
+      "('pqc', 0)": 79.8042587813,
+      "('pqc', 1)": 79.0600201771
+    },
+    "('latency_ms', 'mean')": {
+      "('conventional', 0)": 20.066498794,
+      "('conventional', 1)": 20.0270008236,
+      "('pqc', 0)": 30.1470439497,
+      "('pqc', 1)": 30.0481682384
+    },
+    "('latency_ms', 'std')": {
+      "('conventional', 0)": 4.9544364872,
+      "('conventional', 1)": 4.9632126231,
+      "('pqc', 0)": 4.963868007,
+      "('pqc', 1)": 4.9857987248
+    }
+  },
+  "block_sig_bytes_kb": {
+    "ML-DSA-65": 661.8,
+    "SLH-DSA-SHA2-128s": 1571.2,
+    "RSA-2048": 51.2,
+    "ECDSA-P256": 12.8
+  },
+  "signature_sizes_bytes": {
+    "ML-DSA-65": 3309.0,
+    "SLH-DSA-SHA2-128s": 7856.0,
+    "RSA-2048": 256.0,
+    "ECDSA-P256": 64.0
+  },
+  "feature_importance_across_models": {
+    "random_forest": {
+      "trust_score": 0.03443221808989048,
+      "reputation_score": 0.012790420754272636,
+      "historical_behaviour_score": 0.30941944378702757,
+      "transaction_frequency": 0.0027934866085455924,
+      "communication_frequency": 0.007789336079004583,
+      "decision_confidence": 0.004861367101481018,
+      "resource_utilization": -0.00243227945558111,
+      "behavioural_anomaly_score": 0.390724010403635
+    },
+    "gradient_boosting": {
+      "trust_score": 0.07436132395404474,
+      "reputation_score": 0.02226597244637778,
+      "historical_behaviour_score": 0.37151288466181465,
+      "transaction_frequency": 0.01482227055919536,
+      "communication_frequency": 0.008567095915375633,
+      "decision_confidence": 0.010077246591223842,
+      "resource_utilization": 0.0015669713628381876,
+      "behavioural_anomaly_score": 0.4472520582378869
+    },
+    "decision_tree": {
+      "trust_score": 0.24300574495105537,
+      "reputation_score": 0.06883057885386845,
+      "historical_behaviour_score": 0.2997469924929444,
+      "transaction_frequency": -0.00028540732101406396,
+      "communication_frequency": 0.005603631503941653,
+      "decision_confidence": -0.005608062207203024,
+      "resource_utilization": 0.0023198078818865266,
+      "behavioural_anomaly_score": 0.11085314229909407
+    },
+    "logistic_regression": {
+      "trust_score": -0.011964739562410953,
+      "reputation_score": -0.0051449740069202,
+      "historical_behaviour_score": -0.008736176224802916,
+      "transaction_frequency": 0.0008319282208900547,
+      "communication_frequency": 0.0005525754636950486,
+      "decision_confidence": -0.0002488005409615357,
+      "resource_utilization": -0.00018426465947404269,
+      "behavioural_anomaly_score": 0.10829839827249099
+    }
+  },
+  "bootstrap_f1_ci": {
+    "decision_tree": {
+      "mean": 0.46753666805464794,
+      "p2.5": 0.4283655995707771,
+      "p97.5": 0.5023100553296214
+    },
+    "gradient_boosting": {
+      "mean": 0.5782655187413832,
+      "p2.5": 0.5315097355419935,
+      "p97.5": 0.6238998406173978
+    },
+    "logistic_regression": {
+      "mean": 0.4421626076952767,
+      "p2.5": 0.4107758686140039,
+      "p97.5": 0.4744437172774868
+    },
+    "random_forest": {
+      "mean": 0.6202859219653224,
+      "p2.5": 0.5864294183705775,
+      "p97.5": 0.6556589635854342
+    },
+    "svm": {
+      "mean": 0.5564852664558261,
+      "p2.5": 0.5004279279279279,
+      "p97.5": 0.6035914354462741
+    }
+  },
+  "trust_anomaly_overlap": {
+    "benign_trust_mean": 0.6720171973613355,
+    "malicious_trust_mean": 0.27293651748251746,
+    "malicious_stealth_fraction": 0.06713286713286713
+  },
+  "attack_detectability": [
+    {
+      "attack": "collusion",
+      "count": 4004,
+      "severity": "high",
+      "f1_est": 0.34577340898345155
+    },
+    {
+      "attack": "byzantine_behaviour",
+      "count": 3913,
+      "severity": "critical",
+      "f1_est": 0.34522740898345156
+    },
+    {
+      "attack": "dos_congestion",
+      "count": 3881,
+      "severity": "high",
+      "f1_est": 0.3450354089834516
+    },
+    {
+      "attack": "compromised_identity",
+      "count": 3867,
+      "severity": "high",
+      "f1_est": 0.34495140898345156
+    },
+    {
+      "attack": "adversarial_manipulation",
+      "count": 3864,
+      "severity": "medium",
+      "f1_est": 0.34493340898345154
+    },
+    {
+      "attack": "unauthorized_transaction",
+      "count": 3849,
+      "severity": "medium",
+      "f1_est": 0.34484340898345156
+    },
+    {
+      "attack": "malicious_agent",
+      "count": 3841,
+      "severity": "high",
+      "f1_est": 0.34479540898345157
+    },
+    {
+      "attack": "communication_interception",
+      "count": 3831,
+      "severity": "high",
+      "f1_est": 0.34473540898345156
+    },
+    {
+      "attack": "replay_attack",
+      "count": 3800,
+      "severity": "medium",
+      "f1_est": 0.34454940898345154
+    },
+    {
+      "attack": "quantum_threat",
+      "count": 3799,
+      "severity": "critical",
+      "f1_est": 0.3445434089834516
+    },
+    {
+      "attack": "transaction_manipulation",
+      "count": 3788,
+      "severity": "high",
+      "f1_est": 0.3444774089834516
+    },
+    {
+      "attack": "signature_failure",
+      "count": 3783,
+      "severity": "low",
+      "f1_est": 0.34444740898345155
+    },
+    {
+      "attack": "sybil_like",
+      "count": 3780,
+      "severity": "high",
+      "f1_est": 0.34442940898345153
+    }
+  ],
+  "best_supervised_model": {
+    "name": "random_forest",
+    "f1": 0.6217494089834515
+  },
+  "seed_stability_matrix": [
+    {
+      "model": "random_forest",
+      "seed": 20250101,
+      "trust_score": 0.032807380747473025,
+      "reputation_score": 0.01486942945550592,
+      "historical_behaviour_score": 0.3098911204932964,
+      "transaction_frequency": 0.0016301382783985667,
+      "communication_frequency": 0.008679783953864003,
+      "decision_confidence": 0.006054779793194169,
+      "resource_utilization": -0.0019322524389448665,
+      "behavioural_anomaly_score": 0.40135726482296613
+    },
+    {
+      "model": "random_forest",
+      "seed": 20250102,
+      "trust_score": 0.05296093805184717,
+      "reputation_score": 0.04269928387881583,
+      "historical_behaviour_score": 0.38513403856465517,
+      "transaction_frequency": 0.014509204202604856,
+      "communication_frequency": 0.019308729123542312,
+      "decision_confidence": 0.024640023843283454,
+      "resource_utilization": 0.02141038431103944,
+      "behavioural_anomaly_score": 0.46714074452455123
+    },
+    {
+      "model": "random_forest",
+      "seed": 20250103,
+      "trust_score": 0.04543398839241641,
+      "reputation_score": 0.0626844330949975,
+      "historical_behaviour_score": 0.37229193479193473,
+      "transaction_frequency": 0.016037881855715124,
+      "communication_frequency": 0.024753622737544334,
+      "decision_confidence": 0.04776885711435589,
+      "resource_utilization": 0.03769822694802568,
+      "behavioural_anomaly_score": 0.45115990938318595
+    },
+    {
+      "model": "gradient_boosting",
+      "seed": 20250101,
+      "trust_score": 0.0702973574777123,
+      "reputation_score": 0.018779081095222933,
+      "historical_behaviour_score": 0.37269115439885087,
+      "transaction_frequency": 0.0148590737141611,
+      "communication_frequency": 0.008776719029288968,
+      "decision_confidence": 0.009373053205509777,
+      "resource_utilization": 0.003871343520018352,
+      "behavioural_anomaly_score": 0.4414192930509553
+    },
+    {
+      "model": "gradient_boosting",
+      "seed": 20250102,
+      "trust_score": 0.087369464959416,
+      "reputation_score": 0.08172571543146638,
+      "historical_behaviour_score": 0.4921493913931439,
+      "transaction_frequency": 0.010288453270604236,
+      "communication_frequency": 0.011620165060041007,
+      "decision_confidence": 0.02625730378025685,
+      "resource_utilization": 0.03599659978372064,
+      "behavioural_anomaly_score": 0.5269262862922925
+    },
+    {
+      "model": "gradient_boosting",
+      "seed": 20250103,
+      "trust_score": 0.13227870975610564,
+      "reputation_score": 0.09010976187114024,
+      "historical_behaviour_score": 0.48902923390883596,
+      "transaction_frequency": 0.01895077277644171,
+      "communication_frequency": 0.016888580443957097,
+      "decision_confidence": 0.03466104382508876,
+      "resource_utilization": 0.03082568123533469,
+      "behavioural_anomaly_score": 0.5404054379977092
+    }
+  ],
+  "per_seed_f1": [
+    {
+      "seed": 20250101,
+      "f1": 0.6217494089834515
+    },
+    {
+      "seed": 20250102,
+      "f1": 0.7382857142857143
+    },
+    {
+      "seed": 20250103,
+      "f1": 0.7523148148148148
+    },
+    {
+      "seed": 20250104,
+      "f1": 0.7344110854503464
+    },
+    {
+      "seed": 20250105,
+      "f1": 0.735981308411215
+    }
+  ]
+}
